@@ -11,6 +11,16 @@ author_profile: true
 
 {% include base_path %}
 
+<!-- Selected publications: entries with `featured: true` in their front matter -->
+<h2>Selected publications</h2><hr />
+<ul>
+{%- for post in site.publications reversed -%}
+  {%- if post.featured -%}
+  <li><a href="{% if post.paperurl %}{{ post.paperurl }}{% else %}{{ base_path }}{{ post.url }}{% endif %}"><strong>{{ post.title }}</strong></a><br /><i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}{% if post.featured_note %}. {{ post.featured_note }}{% endif %}</li>
+  {%- endif -%}
+{%- endfor -%}
+</ul>
+
 <!-- New style rendering if publication categories are defined -->
 {% if site.publication_category %}
   {% for category in site.publication_category  %}

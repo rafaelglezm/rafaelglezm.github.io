@@ -29,19 +29,25 @@ Competitive funding and contracts
 * Juan Rodés contract (JR24/00064), ISCIII, 2025-2029, co-funded by the European Union. Current post.
 * Río Hortega contract (CM22/00259), ISCIII, 2023-2025.
 * Mobility grant M-AES (MV24/00106), ISCIII, 2025, for a research stay at the MRC Clinical Trials Unit at UCL, London.
+* Principal investigator (co-principal investigator: S. Ojeda), ISCIII health research project PI26/00816 (Acción Estratégica en Salud 2026), 2027-2030, on the relevance of cardiovascular endpoints from the patient's perspective and its impact on the design and analysis of clinical trials.
 * Principal investigator on competitive grants of the Spanish and Andalusian Societies of Cardiology (including CTOXALL and the Jesús Saldaña Multicentre Grant, SAC 2026).
 * Principal investigator, clinical and epidemiological research grant of the Spanish Society of Cardiology (SEC/FEC), 2026, on the relevance of patient-centred cardiovascular endpoints in the design and analysis of clinical trials.
 * Co-investigator on ISCIII projects (PI23/01554, PMP22/00105, PI21/00949) and the European COMPASS project.
 
 Research focus
 ======
-Heart failure, cardio-oncology, ischaemic heart disease, randomised clinical trials, trial methodology and patient preferences. Author or co-author of more than 75 peer-reviewed publications, several as principal author and several in top-decile (D1) journals.
+Heart failure, cardio-oncology, ischaemic heart disease, randomised clinical trials, trial methodology and patient preferences. Author or co-author of more than 85 peer-reviewed publications, several as principal author and several in top-decile (D1) journals.
+
+Research software and online tools
+======
+* [DapaTAVI risk calculator](https://rafaelglezm.github.io/dapatavi-risk/). Open, browser-based calculator (R Shiny compiled to WebAssembly) of the baseline risk model developed in the DapaTAVI trial. From nine clinical variables it returns the predicted 12-month risk of all-cause death or worsening heart failure after TAVI, together with the exploratory, group-level findings of the trial by predicted risk. It accompanies the article "Effect of dapagliflozin after TAVI according to a baseline risk model: a substudy of the DapaTAVI randomized controlled trial" (*European Heart Journal - Cardiovascular Pharmacotherapy*, accepted for publication, 2026). Research and educational tool that illustrates the risk-modelling approach; not intended for clinical use.
 
 Editorial and professional service
 ======
 * Statistical Editor, *JACC: Advances*, 2026-2031.
 * Former Editorial Board Member, *BMC Medicine* and *BMC Cardiovascular Disorders* (until 2026).
-* Board member, Young Cardiologists Group, Spanish Society of Cardiology (SEC).
+* Board member, Heart Failure Association of the Spanish Society of Cardiology (SEC), 2026-2028.
+* Former board member, Young Cardiologists Group, Spanish Society of Cardiology (SEC) (until 2026).
 * Member, Cardio-Oncology working groups of the Spanish (SEC) and Andalusian (SAC) Societies of Cardiology.
 * Peer-review accreditations: CASEC reviewer (Revista Española de Cardiología; REC Interventional Cardiology). Author Service Award 2026, BMC Cardiovascular Disorders. Reviewer, JACC: Advances.
 
