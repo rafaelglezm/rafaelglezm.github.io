@@ -126,7 +126,7 @@ atom_feed:
 
 
 # SEO Related
-google_site_verification :
+google_site_verification : "aDZoe_mUULDimXDvbZwA2iLZlz2euDiCBg-HSqc5gAY"
 bing_site_verification   :
 alexa_site_verification  :
 yandex_site_verification :
@@ -144,9 +144,14 @@ og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
+  type                   : Person # Person or Organization (defaults to Person)
+  name                   : "Rafael González-Manzanares" # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://orcid.org/0000-0001-8446-7369"
+    - "https://scholar.google.com/citations?user=UThL6p4AAAAJ"
+    - "https://www.linkedin.com/in/rafaelglezmanz"
+    - "https://x.com/rafaelglezm"
+    - "https://github.com/rafaelglezm"
 
 
 # Analytics

@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "About"
+title: "Cardiologist and physician-scientist"
 author_profile: true
 redirect_from:
   - /about/
@@ -13,11 +13,15 @@ I am an Emerging Investigator at the **Maimónides Biomedical Research Institute
 
 Research focus
 ======
-I conduct clinical and methodological research, always with the aim of improving patient-centred outcomes. My main areas of interest are the most prevalent cardiovascular conditions, particularly **heart failure** and **ischaemic heart disease**, together with **cardio-oncology** and the study of vulnerable populations exposed to the cardiotoxic effects of cancer therapies. More recently I have developed a line of **clinical-trial methodology**, including the use of healthcare-systems data to design more efficient trials and the application of estimands such as the win ratio to composite endpoints. Within this line, I am principal investigator of a multicentre project on the relevance of cardiovascular endpoints from the patient's perspective and its impact on the design and analysis of clinical trials, funded by the ISCIII (PI26/00816, 2027-2030) and by the Spanish and Andalusian Societies of Cardiology.
+I conduct clinical and methodological research, always with the aim of improving patient-centred outcomes. My main areas of interest are the most prevalent cardiovascular conditions, particularly **heart failure** and **ischaemic heart disease**, together with **cardio-oncology** and the study of vulnerable populations exposed to the cardiotoxic effects of cancer therapies. More recently I have developed a line of **clinical-trial methodology**, including the use of healthcare-systems data to design more efficient trials and the application of estimands such as the win ratio to composite endpoints. Within this line, I am **principal investigator** of a multicentre project on the relevance of cardiovascular endpoints from the patient's perspective and its impact on the design and analysis of clinical trials, **funded by the ISCIII (PI26/00816, 2027-2030)** and by the Spanish and Andalusian Societies of Cardiology.
 
 Training
 ======
 I hold a **PhD in Biomedicine** from the Universidad de Córdoba (2022) and an **MSc in Statistics for Clinical Trials** from **University College London (UCL)**, awarded with Distinction. My UCL research project, carried out during an ISCIII-funded mobility stay at the **MRC Clinical Trials Unit at UCL**, validated a computational algorithm for the identification of myocardial infarction in healthcare-systems data. I maintain an active methodological collaboration with the unit.
+
+Service and teaching
+======
+I serve as **Statistical Editor** of *JACC: Advances* and I am a board member of the **Heart Failure Association of the Spanish Society of Cardiology (SEC)**. Alongside my clinical and research activity, I supervise doctoral theses and undergraduate dissertations and teach within the Degree in Medicine at the Universidad de Córdoba. Details are on the [Teaching](/teaching/) and [CV](/cv/) pages.
 
 Selected publications
 ======
@@ -31,10 +35,6 @@ I am author or co-author of more than 85 peer-reviewed publications, several of 
   {%- endif -%}
 {%- endfor -%}
 </ul>
-
-Service and teaching
-======
-I serve as **Statistical Editor** of *JACC: Advances* and I am a board member of the **Heart Failure Association of the Spanish Society of Cardiology (SEC)**. Alongside my clinical and research activity, I supervise doctoral theses and undergraduate dissertations and teach within the Degree in Medicine at the Universidad de Córdoba. Details are on the [Teaching](/teaching/) and [CV](/cv/) pages.
 
 Contact
 ======
